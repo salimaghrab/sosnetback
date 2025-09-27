@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SOS-main.props" />
+</Project>

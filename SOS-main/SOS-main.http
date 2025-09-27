@@ -1,0 +1,6 @@
+@SOS_main_HostAddress = http://localhost:5076
+
+GET {{SOS_main_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
